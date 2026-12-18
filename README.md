@@ -1,8 +1,8 @@
 # MEJA TERAKHIR — The Last Table
 
-![make.fun bounty](https://make.fun/badge/best-card-game-20261218-0000.svg)
-![rank](https://make.fun/badge/best-card-game-20261218-0000/sintajojoo/meja-terakhir/rank.svg)
-![reward](https://make.fun/badge/best-card-game-20261218-0000/sintajojoo/meja-terakhir/reward.svg)
+[![make.fun · best-card-game-20261218-0000](https://make.fun/badge/best-card-game-20261218-0000.svg)](https://make.fun/bounty/best-card-game-20261218-0000?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000)
+[![rank](https://make.fun/badge/best-card-game-20261218-0000/sintajojoo/meja-terakhir/rank.svg)](https://make.fun/bounty/best-card-game-20261218-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000)
+[![reward](https://make.fun/badge/best-card-game-20261218-0000/sintajojoo/meja-terakhir/reward.svg)](https://make.fun/bounty/best-card-game-20261218-0000?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000)
 
 A trick-taking card duel against five AI regulars at a midnight coffee
 stall (warung kopi). Both hands lie face-up on the table — every decision
